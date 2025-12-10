@@ -1,0 +1,148 @@
+:root {
+  --primary-color: #6366f1;
+  --surface-color: #fff;
+  --box-shadow: 0 2px 8px rgba(0, 0, 0, 0.08);
+  --border-radius: 8px;
+  --header-height: 60px;
+  --sidebar-width: 220px;
+  --font-family: "Inter", Arial, sans-serif;
+}
+
+body {
+    margin: 0;
+    font-family: var(--font-family);
+    background: #f6f7fb;
+    color: #222;
+
+}
+
+header {
+    height: var(--header-height);
+    background-color: var(--primary-color);
+    color: #fff;
+    display: flex;
+    align-items: center;
+    justify-content: space-between;
+    padding: 0.2rem;
+    box-shadow: var(--box-shadow);
+
+}
+
+nav {
+  display: flex;
+  gap: 1.5rem;
+}
+
+nav a {
+  color: #fff;
+  text-decoration: none;
+  font-weight: 500;
+  padding: 0.5rem 1rem;
+  border-radius: 4px;
+  transition: background 0.2s;
+  
+}
+
+nav a.active,
+nav a:active {
+  background: #e0e7ff;
+  color: #3730a3;
+  font-weight: bold;
+  text-decoration: underline;
+}
+
+nav a:hover {
+    background: rgba(255, 255, 255, 0.15);
+}
+
+.page-section {
+    display: none;
+    max-width: 800px;
+    margin: 2rem auto;
+    background: var(--surface-color);
+    border-radius: var(--border-radius);
+    box-shadow: var(--box-shadow);
+    padding: 2rem;
+    
+}
+
+.page-section.active {
+  display: block;
+}
+
+.auth-form {
+  display: flex;
+  flex-direction: column;
+  gap: 1rem;
+  max-width: 350px;
+  margin: 2rem auto 0 auto;
+  background: var(--surface-color);
+  border-radius: var(--border-radius);
+  box-shadow: var(--box-shadow);
+  padding: 2rem;
+}
+
+.auth-form input {
+  padding: 0.75rem 1rem;
+  border: 1px solid #ddd;
+  border-radius: 4px;
+  font-size: 1rem;
+}
+
+
+.auth-form button {
+  background: var(--primary-color);
+  color: #fff;
+  border: none;
+  border-radius: 4px;
+  padding: 0.75rem 1rem;
+  font-size: 1rem;
+  font-weight: 600;
+  cursor: pointer;
+  transition: background 0.2s;
+}
+
+.auth-form button:hover {
+  background: #4f46e5;
+}
+.auth-form p {
+  margin: 0;
+  font-size: 0.95rem;
+  text-align: center;
+}
+.auth-error {
+  color: #dc3545;
+  font-size: 0.95rem;
+  min-height: 1.2em;
+  text-align: center;
+}
+
+button {
+  font-family: inherit;
+}
+
+
+#tasks-list,
+#notes-list {
+  display: flex;
+  flex-direction: column;
+  gap: 1.5rem;
+  margin-top: 1.5rem;
+}
+
+
+#logout-btn {
+  background: #dc3545;
+  color: #fff;
+  border: none;
+  border-radius: 4px;
+  padding: 0.5rem 1.2rem;
+  font-size: 1rem;
+  font-weight: 600;
+  cursor: pointer;
+  margin-left: 1rem;
+  transition: background 0.2s;
+}
+#logout-btn:hover {
+  background: #b91c1c;
+}
