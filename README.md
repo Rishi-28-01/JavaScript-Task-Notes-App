@@ -2,7 +2,7 @@
 
 A full-stack web app providing secure login, task management, notes organizer, status tracking, search + filtering, and local cache sync with JSON Server backend.
 
-## 🚀 Features  
+## Features  
 ✔ User login & signup  
 ✔ Persistent authentication  
 ✔ Task CRUD  
@@ -12,14 +12,14 @@ A full-stack web app providing secure login, task management, notes organizer, s
 ✔ LocalStorage caching  
 ✔ JSON Server mock backend  
 
-## 📌 Tech Stack  
+##Tech Stack  
 - HTML  
 - CSS  
 - JavaScript  
 - JSON Server  
 - LocalStorage  
 
-## 🔧 How to run locally  
+## How to run locally  
 
 1. Install dependencies  
    ```bash
